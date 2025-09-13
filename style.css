@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  background-color: #222;
+  color: #fff;
+  overflow: hidden;
+}
+
+.game-container {
+  position: relative;
+  z-index: 1;
+}
+
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 0;
+  opacity: 0.3;
+}
+
+#cookieButton {
+  background: none;
+  border: none;
+  margin-top: 20px;
+}
+
+#cookieButton img {
+  width: 150px;
+  transition: transform 0.1s;
+}
+
+#cookieButton:active img {
+  transform: scale(0.95);
+}
+
+.shop {
+  margin-top: 30px;
+}
+
+.shop button {
+  background-color: #444;
+  border: 2px solid #888;
+  color: #fff;
+  padding: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.shop img {
+  width: 32px;
+  vertical-align: middle;
+  margin-right: 8px;
+}
